@@ -1,6 +1,7 @@
 import "./index.css";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { Navbar } from "./components/Navbar";
+import HeroSection from "./components/HeroSection";
 
 
 export function App() {
@@ -8,6 +9,7 @@ export function App() {
     <div>
       <BrowserRouter>
         <Navbar />
+        <HeroSection />
         <Routes>
         </Routes>
       </BrowserRouter>

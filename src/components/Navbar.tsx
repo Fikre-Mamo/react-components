@@ -21,7 +21,7 @@ export const Navbar = () => {
 
   return (
     <>
-      <header className="sticky top-0 z-50 bg-white">
+      <header className="sticky top-0 z-50 bg-white mt-6">
         {/* Navbar */}
         <nav className="flex items-center justify-between py-3 px-7">
           {/* Logo */}
@@ -46,6 +46,7 @@ export const Navbar = () => {
               </Link>
             </div> */}
             {/* button dark mode toggle */}
+            <p className="font-bold rounded-full border border-neutral-300 px-6 py-3 transition hover:bg-neutral-100">Available</p>
             <button
               className="text-xl cursor-pointer"
               onClick={() => {
