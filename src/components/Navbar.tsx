@@ -7,6 +7,7 @@ const navigation = [
   { name: "About", href: "/about" },
   { name: "Projects", href: "/projects" },
   { name: "Contact", href: "/contact" },
+  { name: "Certifications", href: "/Certifications" },
 ];
 
 export const Navbar = () => {
@@ -21,9 +22,9 @@ export const Navbar = () => {
 
   return (
     <>
-      <header className="sticky top-0 z-50 bg-white mt-6">
+      <header className="sticky top-0 z-50 bg-white mt-4">
         {/* Navbar */}
-        <nav className="flex items-center justify-between py-3 px-7">
+        <nav className="flex items-center justify-between px-3">
           {/* Logo */}
           <p className="logo">FIKRE</p>
           {/* Navbar List */}
@@ -47,18 +48,6 @@ export const Navbar = () => {
             </div> */}
             {/* button dark mode toggle */}
             <p className="font-bold rounded-full border border-neutral-300 px-6 py-3 transition hover:bg-neutral-100">Available</p>
-            <button
-              className="text-xl cursor-pointer"
-              onClick={() => {
-                setDarkMode(!darkMode);
-              }}
-            >
-              {darkMode ? (
-                <FaMoon className="text-neutral-200" />
-              ) : (
-                <FaSun className="text-amber-400" />
-              )}
-            </button>
           </div>
         </nav>
       </header>
