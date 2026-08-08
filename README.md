@@ -1,4 +1,4 @@
-# React components
+# bun-react-tailwind-template
 
 To install dependencies:
 
