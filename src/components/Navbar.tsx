@@ -26,28 +26,17 @@ export const Navbar = () => {
         {/* Navbar */}
         <nav className="flex items-center justify-between px-3">
           {/* Logo */}
-          <p className="logo">FIKRE</p>
+          <a href="/" className="logo cursor-pointer">FIKRE</a>
           {/* Navbar List */}
-          <ul className="flex gap-10 items-center justify-center py-2 bg-black text-white px-5 rounded-3xl">
+          <ul className="flex gap-10 items-center justify-center py-2">
             {navigation.map((nav, index) => (
-              <Link className="rounded-md px-2 py-1 hover:bg-white hover:text-black transition duration-300 ease-in-out" to={nav.href} key={index}>
+              <Link className="rounded-md px-2 py-1 hover:bg-black hover:text-white transition duration-300 ease-in-out" to={nav.href} key={index}>
                 {nav.name}
               </Link>
             ))}
           </ul>
           <div className="flex items-center gap-5">
-            {/* <div className="flex items-center bg-neutral-800 p-3 rounded-xl">
-              <input
-                type="text"
-                placeholder="search"
-                className="bg-[#252525] text-neutral-200 border-none outline-none focus:outline-none focus:ring-0"
-              />
-              <Link to="/Home">
-                <FaSearch className="text-white" />
-              </Link>
-            </div> */}
-            {/* button dark mode toggle */}
-            <p className="font-bold rounded-full border border-neutral-300 px-6 py-3 transition hover:bg-neutral-100">Available</p>
+            <p className="text-xs font-semibold rounded-full border border-neutral-300 px-4 py-2  transition duration-300 ease-in-out hover:bg-black hover:text-white">Available</p>
           </div>
         </nav>
       </header>
