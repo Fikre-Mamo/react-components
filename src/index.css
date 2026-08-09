@@ -1,8 +1,19 @@
 @import "tailwindcss";
 
-.logo {
+body {
+    background-color: rgb(250, 250, 250);
     font-family: Helvetica, sans-serif;
+}
+
+.logo {
     font-weight: 700;
     font-size: 20px;
     color: #2e2e2e;
+}
+.logo:hover {
+    color: #4f39f6
+}
+
+.about-section {
+    height: 90dvh;
 }

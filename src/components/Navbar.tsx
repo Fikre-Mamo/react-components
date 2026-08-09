@@ -22,21 +22,21 @@ export const Navbar = () => {
 
   return (
     <>
-      <header className="sticky top-0 z-50 bg-white mt-4">
+      <header className="sticky top-0 z-50 bg-white">
         {/* Navbar */}
         <nav className="flex items-center justify-between px-3">
           {/* Logo */}
-          <a href="/" className="logo cursor-pointer">FIKRE</a>
+          <a href="/" className="logo cursor-pointe">FIKRE</a>
           {/* Navbar List */}
           <ul className="flex gap-10 items-center justify-center py-2">
             {navigation.map((nav, index) => (
-              <Link className="rounded-md px-2 py-1 hover:bg-black hover:text-white transition duration-300 ease-in-out" to={nav.href} key={index}>
+              <Link className="rounded-md px-2 py-1 hover:bg-indigo-600 hover:text-white transition duration-300 ease-in-out" to={nav.href} key={index}>
                 {nav.name}
               </Link>
             ))}
           </ul>
           <div className="flex items-center gap-5">
-            <p className="text-xs font-semibold rounded-full border border-neutral-300 px-4 py-2  transition duration-300 ease-in-out hover:bg-black hover:text-white">Available</p>
+            <p className="text-xs font-semibold rounded-full border border-neutral-300 px-4 py-2  transition duration-300 ease-in-out hover:bg-indigo-600 hover:text-white">Available</p>
           </div>
         </nav>
       </header>

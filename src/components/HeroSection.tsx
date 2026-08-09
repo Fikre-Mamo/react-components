@@ -1,6 +1,7 @@
 function HeroSection() {
+  const linkedIn = 'https://www.linkedin.com/in/fikremichael-mamo-46185b331/'
   return (
-    <main className="flex min-h-[calc(100vh-80px)] items-center justify-center px-6">
+    <main className="flex min-h-[calc(100vh)] items-center justify-center px-6">
       <svg
         aria-hidden="true"
         className="absolute inset-x-0 top-0 -z-10 h-256 w-full stroke-gray-200 mask-[radial-gradient(32rem_32rem_at_center,white,transparent)]"
@@ -31,13 +32,12 @@ function HeroSection() {
         />
       </svg>
       <div className="max-w-3xl text-center">
-        <h1 className="text-5xl font-bold tracking-tight md:text-7xl">
-          Building things for the web.
+        <h1 className="text-neutral-900 text-5xl font-bold tracking-tight md:text-7xl">
+          Full Stack <span className="text-indigo-600">Developer</span>
         </h1>
 
         <p className="mx-auto mt-6 max-w-2xl text-lg text-neutral-600 dark:text-neutral-400">
-          I build modern web applications using React, Next.js, TypeScript and
-          other modern technologies.
+         I build fast, and reliable web applications, from idea to production.
         </p>
 
         <div className="mt-8 flex justify-center gap-4">
@@ -49,8 +49,9 @@ function HeroSection() {
           </a>
 
           <a
-            href="#contact"
-            className="rounded-full border border-neutral-300 px-6 py-3 transition hover:bg-neutral-100"
+            href={linkedIn}
+            target="_blank"
+            className="rounded-full border border-neutral-300 px-6 py-3 transition hover:bg-indigo-600 hover:text-white"
           >
             LinkedIn
           </a>
