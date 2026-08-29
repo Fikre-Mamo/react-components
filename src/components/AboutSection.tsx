@@ -75,12 +75,13 @@ function AboutSection() {
           </ul>
           <div className="flex gap-6">
             <a 
-            className="rounded-full bg-black px-6 py-3 text-white transition hover:bg-neutral-800"
+            className="rounded-full px-6 py-3 text-white bg-indigo-600 hover:bg-neutral-100 hover:text-black
+            border border-neutral-300 peer"
             href={resume} 
             download={'Fikremicheal_CV'}
             >Resume</a>
             <a 
-            className="bg-neutral-50 rounded-full border border-neutral-300 px-6 py-3 transition hover:bg-indigo-600 hover:text-white"
+            className="bg-neutral-50 rounded-full border border-neutral-300 px-6 py-3 transition peer-hover:bg-indigo-600 peer-hover:text-white"
             href="">
             Twitter</a>
           </div>
